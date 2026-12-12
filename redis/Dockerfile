@@ -1,4 +1,4 @@
-FROM redis:alpine
+FROM redis:8.2.13-alpine
 
 LABEL maintainer="hyancat.cn@gmail.com"
 

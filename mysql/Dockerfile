@@ -1,4 +1,4 @@
-FROM mysql:8
+FROM mysql:8.4.13.1
 
 LABEL maintainer="hyancat.cn@gmail.com"
 
